@@ -1,0 +1,305 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.28,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.64,0:00:25.28,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.88,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.00,0:01:31.64,Default,,0,0,0,,Who is that?
+Dialogue: 0,0:01:31.72,0:01:33.00,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:01:33.08,0:01:35.52,Default,,0,0,0,,We want all your powers!
+Dialogue: 0,0:01:35.60,0:01:36.64,Default,,0,0,0,,Or else what?
+Dialogue: 0,0:01:36.72,0:01:39.56,Default,,0,0,0,,Or else Private Pang\Nwill teach you a lesson!
+Dialogue: 0,0:01:40.60,0:01:42.52,Default,,0,0,0,,You need to prove your loyalty!
+Dialogue: 0,0:01:42.60,0:01:44.48,Default,,0,0,0,,Defeat these Earth kids!
+Dialogue: 0,0:01:44.56,0:01:46.60,Default,,0,0,0,,What are you doing, Fang?
+Dialogue: 0,0:01:46.68,0:01:48.08,Default,,0,0,0,,Why are you defending them?
+Dialogue: 0,0:01:48.16,0:01:50.00,Default,,0,0,0,,Stop it! You're supposed to be friends!
+Dialogue: 0,0:01:50.08,0:01:53.24,Default,,0,0,0,,Don't do it, BoBoiBoy! Fang!
+Dialogue: 0,0:01:53.96,0:01:56.88,Default,,0,0,0,,BETWEEN FRIEND AND FOE
+Dialogue: 0,0:02:18.84,0:02:21.12,Default,,0,0,0,,Energy from the power watches identified.
+Dialogue: 0,0:02:22.04,0:02:23.88,Default,,0,0,0,,{\an8}{\i1}Good. Begin your mission{\i0}
+Dialogue: 0,0:02:23.96,0:02:26.00,Default,,0,0,0,,{\an8}{\i1}to acquire those Power Watches.{\i0}
+Dialogue: 0,0:02:26.08,0:02:28.84,Default,,0,0,0,,-Yes, Captain.\N{\i1}-Keep your identity a secret.{\i0}
+Dialogue: 0,0:02:28.92,0:02:32.60,Default,,0,0,0,,{\i1}If necessary, use force. Good luck.{\i0}
+Dialogue: 0,0:02:32.68,0:02:33.64,Default,,0,0,0,,Thank you, Captain.
+Dialogue: 0,0:02:38.00,0:02:41.08,Default,,0,0,0,,Captain, why not wait for me?
+Dialogue: 0,0:02:41.16,0:02:44.68,Default,,0,0,0,,{\an8}{\i1}I believe you will be needing some time.{\i0}
+Dialogue: 0,0:02:44.76,0:02:48.12,Default,,0,0,0,,{\an8}{\i1}You have yet to identify{\i0}\N{\i1}the owners of the power watches.{\i0}
+Dialogue: 0,0:02:48.20,0:02:49.16,Default,,0,0,0,,But, Captain…
+Dialogue: 0,0:02:49.24,0:02:53.08,Default,,0,0,0,,{\an8}{\i1}I will come back in due time.{\i0}
+Dialogue: 0,0:03:08.56,0:03:11.56,Default,,0,0,0,,The energy source\Nseems to be in that direction.
+Dialogue: 0,0:03:11.64,0:03:15.64,Default,,0,0,0,,{\i1}Attention. The train to Rintis Island{\i0}\N{\i1}will be departing shortly.{\i0}
+Dialogue: 0,0:03:32.12,0:03:33.64,Default,,0,0,0,,This fight is really intense!
+Dialogue: 0,0:03:33.72,0:03:35.52,Default,,0,0,0,,We're lucky we didn't get hit!
+Dialogue: 0,0:03:35.60,0:03:38.80,Default,,0,0,0,,What are you waiting for?
+Dialogue: 0,0:03:41.28,0:03:44.32,Default,,0,0,0,,We are not enemies. We are friends!
+Dialogue: 0,0:03:46.00,0:03:47.96,Default,,0,0,0,,-Friends?\N-I'm sorry, Captain.
+Dialogue: 0,0:03:48.04,0:03:52.28,Default,,0,0,0,,You dare disobey your captain's orders?
+Dialogue: 0,0:03:52.36,0:03:54.48,Default,,0,0,0,,How could you do this?
+Dialogue: 0,0:03:54.56,0:03:58.16,Default,,0,0,0,,You abandoned me all alone on this planet!
+Dialogue: 0,0:03:58.24,0:04:00.32,Default,,0,0,0,,They're the only friends I have.
+Dialogue: 0,0:04:00.40,0:04:03.12,Default,,0,0,0,,When did you become such a softie?
+Dialogue: 0,0:04:03.20,0:04:05.88,Default,,0,0,0,,This brat needs to be taught a lesson…
+Dialogue: 0,0:04:05.96,0:04:06.92,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:04:11.92,0:04:13.60,Default,,0,0,0,,Let me settle this.
+Dialogue: 0,0:04:17.60,0:04:19.92,Default,,0,0,0,,It's all right, Fang. We will protect you.
+Dialogue: 0,0:04:22.32,0:04:25.08,Default,,0,0,0,,Fang is our friend.\NHe is not evil like you!
+Dialogue: 0,0:04:25.16,0:04:27.36,Default,,0,0,0,,He won't listen to your orders again!
+Dialogue: 0,0:04:31.64,0:04:33.44,Default,,0,0,0,,Energy Thrust!
+Dialogue: 0,0:04:34.24,0:04:36.20,Default,,0,0,0,,Shadow Protector!
+Dialogue: 0,0:04:50.20,0:04:52.00,Default,,0,0,0,,Shadow Finger Attack!
+Dialogue: 0,0:04:58.92,0:05:00.08,Default,,0,0,0,,Energy Constrictors!
+Dialogue: 0,0:05:07.08,0:05:09.00,Default,,0,0,0,,Have you forgotten who I am?
+Dialogue: 0,0:05:09.08,0:05:12.48,Default,,0,0,0,,Have you forgotten\Nwho's always taken care of you?
+Dialogue: 0,0:05:13.24,0:05:14.52,Default,,0,0,0,,No, Captain…
+Dialogue: 0,0:05:15.56,0:05:17.36,Default,,0,0,0,,Then what is your excuse?
+Dialogue: 0,0:05:17.44,0:05:22.08,Default,,0,0,0,,I sent you on a mission here\Nto acquire their powers,
+Dialogue: 0,0:05:22.16,0:05:23.60,Default,,0,0,0,,not to fraternize!
+Dialogue: 0,0:05:24.92,0:05:27.20,Default,,0,0,0,,Forgive me, Captain!
+Dialogue: 0,0:05:30.64,0:05:32.28,Default,,0,0,0,,I will teach you a lesson.
+Dialogue: 0,0:05:34.00,0:05:35.48,Default,,0,0,0,,Let go of Fang!
+Dialogue: 0,0:05:35.56,0:05:37.44,Default,,0,0,0,,BoBoiBoy Quake!
+Dialogue: 0,0:05:37.52,0:05:39.64,Default,,0,0,0,,Earth Golem!
+Dialogue: 0,0:05:40.16,0:05:43.12,Default,,0,0,0,,Giga Punch!
+Dialogue: 0,0:05:48.84,0:05:51.08,Default,,0,0,0,,Yeah! Beat him up, BoBoiBoy!
+Dialogue: 0,0:05:54.08,0:05:55.16,Default,,0,0,0,,How dull.
+Dialogue: 0,0:05:55.72,0:05:57.24,Default,,0,0,0,,Energy Kick!
+Dialogue: 0,0:06:08.24,0:06:11.60,Default,,0,0,0,,Don't, BoBoiBoy. You're no match for him.
+Dialogue: 0,0:06:14.00,0:06:16.08,Default,,0,0,0,,You should listen to Pang.
+Dialogue: 0,0:06:17.24,0:06:20.92,Default,,0,0,0,,Our captain is the most notorious being\Nin the entire universe.
+Dialogue: 0,0:06:22.04,0:06:24.16,Default,,0,0,0,,Just look at his energy barrier.
+Dialogue: 0,0:06:26.64,0:06:29.48,Default,,0,0,0,,No wonder\Nwe can't get to Fang and BoBoiBoy!
+Dialogue: 0,0:06:29.56,0:06:30.84,Default,,0,0,0,,There's a barrier!
+Dialogue: 0,0:06:30.92,0:06:34.44,Default,,0,0,0,,You will regret this betrayal,\NPrivate Pang!
+Dialogue: 0,0:06:43.32,0:06:45.64,Default,,0,0,0,,My friend's name is Fang! Not Pang!
+Dialogue: 0,0:06:53.60,0:06:56.16,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:07:00.84,0:07:04.60,Default,,0,0,0,,It's BoBoiBoy's first try\Nat splitting into Earth, Fire, and Water!
+Dialogue: 0,0:07:04.68,0:07:06.28,Default,,0,0,0,,Incredible!
+Dialogue: 0,0:07:06.36,0:07:09.04,Default,,0,0,0,,But their powers are still\Nin the early stages!
+Dialogue: 0,0:07:09.12,0:07:11.44,Default,,0,0,0,,We will destroy your energy barrier!
+Dialogue: 0,0:07:12.12,0:07:13.00,Default,,0,0,0,,Go ahead and try.
+Dialogue: 0,0:07:16.12,0:07:20.08,Default,,0,0,0,,BoBoiBoy Water! I finally get to meet you!
+Dialogue: 0,0:07:21.60,0:07:23.40,Default,,0,0,0,,Can you not burst my bubble?
+Dialogue: 0,0:07:23.92,0:07:26.68,Default,,0,0,0,,Hurry! Attack Kaizo!
+Dialogue: 0,0:07:26.76,0:07:29.76,Default,,0,0,0,,Let's. Water, show off your skills!
+Dialogue: 0,0:07:31.16,0:07:34.12,Default,,0,0,0,,Watch this. Water Shot!
+Dialogue: 0,0:07:38.04,0:07:39.56,Default,,0,0,0,,Now, my turn!
+Dialogue: 0,0:07:39.64,0:07:42.68,Default,,0,0,0,,Repetitive Fireball Attack!
+Dialogue: 0,0:07:42.76,0:07:44.32,Default,,0,0,0,,Earth Pillar!
+Dialogue: 0,0:07:51.52,0:07:54.64,Default,,0,0,0,,Nothing can penetrate my energy barrier!
+Dialogue: 0,0:07:55.56,0:07:57.00,Default,,0,0,0,,Showing off, are you?
+Dialogue: 0,0:08:00.36,0:08:02.64,Default,,0,0,0,,Water Whale Sphere!
+Dialogue: 0,0:08:10.64,0:08:13.52,Default,,0,0,0,,Awesome! Let's do a combo!
+Dialogue: 0,0:08:16.32,0:08:19.40,Default,,0,0,0,,Maximum Fireball!
+Dialogue: 0,0:08:27.00,0:08:28.60,Default,,0,0,0,,Hey, don't!
+Dialogue: 0,0:08:35.48,0:08:37.96,Default,,0,0,0,,Why did you ruin my attack?
+Dialogue: 0,0:08:39.24,0:08:41.32,Default,,0,0,0,,Never mind. Let me attack instead.
+Dialogue: 0,0:08:41.40,0:08:43.16,Default,,0,0,0,,Fireball!
+Dialogue: 0,0:08:45.48,0:08:46.92,Default,,0,0,0,,Why did you wipe out my flames?
+Dialogue: 0,0:08:47.00,0:08:49.12,Default,,0,0,0,,You wiped out my Water Whale Sphere!
+Dialogue: 0,0:08:49.72,0:08:51.64,Default,,0,0,0,,You…
+Dialogue: 0,0:08:51.72,0:08:54.48,Default,,0,0,0,,What? Want to take a shot? Bring it on!
+Dialogue: 0,0:08:57.32,0:08:58.72,Default,,0,0,0,,Take that!
+Dialogue: 0,0:08:58.80,0:09:01.12,Default,,0,0,0,,Hey, quit it! Don't fight!
+Dialogue: 0,0:09:02.16,0:09:03.68,Default,,0,0,0,,What a waste of time!
+Dialogue: 0,0:09:03.76,0:09:05.40,Default,,0,0,0,,Energy Thrust!
+Dialogue: 0,0:09:12.32,0:09:15.24,Default,,0,0,0,,Serves them right for mucking about!
+Dialogue: 0,0:09:18.84,0:09:20.04,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:09:23.40,0:09:27.08,Default,,0,0,0,,The power watches are wasted\Non immature brats like you!
+Dialogue: 0,0:09:27.16,0:09:28.24,Default,,0,0,0,,Immature brat?
+Dialogue: 0,0:09:28.96,0:09:30.88,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:09:30.96,0:09:33.16,Default,,0,0,0,,Thunderstorm Slash!
+Dialogue: 0,0:09:50.48,0:09:53.32,Default,,0,0,0,,If you really want a sword fight,\Nthen come!
+Dialogue: 0,0:09:54.04,0:09:55.48,Default,,0,0,0,,Let's us fight with swords!
+Dialogue: 0,0:09:56.84,0:09:58.68,Default,,0,0,0,,Energy Sword!
+Dialogue: 0,0:10:01.32,0:10:03.68,Default,,0,0,0,,That sword wiped out Ejo Jo\Nwith a single strike!
+Dialogue: 0,0:10:05.60,0:10:07.08,Default,,0,0,0,,Watch out, BoBoiBoy!
+Dialogue: 0,0:10:13.72,0:10:15.32,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:10:30.04,0:10:31.88,Default,,0,0,0,,Captain Kaizo is pretty awesome!
+Dialogue: 0,0:10:31.96,0:10:33.56,Default,,0,0,0,,Hey. Whose side are you on?
+Dialogue: 0,0:10:35.12,0:10:37.20,Default,,0,0,0,,Hey, the energy barrier is gone!
+Dialogue: 0,0:10:38.16,0:10:39.88,Default,,0,0,0,,What? How come it's gone?
+Dialogue: 0,0:10:42.68,0:10:45.20,Default,,0,0,0,,I think all his energy is in that sword.
+Dialogue: 0,0:10:45.28,0:10:46.68,Default,,0,0,0,,That's why it's gone.
+Dialogue: 0,0:10:46.76,0:10:48.00,Default,,0,0,0,,This is our chance!
+Dialogue: 0,0:10:48.08,0:10:51.60,Default,,0,0,0,,Let's rescue Fang\Nwhile BoBoiBoy has got Kaizo's attention!
+Dialogue: 0,0:10:51.68,0:10:52.72,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:10:52.80,0:10:56.04,Default,,0,0,0,,Hey, look out!\NWe don't know Lahap's powers…
+Dialogue: 0,0:10:57.88,0:10:59.36,Default,,0,0,0,,Ying, are you all right?
+Dialogue: 0,0:11:00.32,0:11:02.88,Default,,0,0,0,,I'm okay, but what shot was that?
+Dialogue: 0,0:11:05.76,0:11:08.00,Default,,0,0,0,,Hey, don't be in such a rush.
+Dialogue: 0,0:11:09.20,0:11:11.52,Default,,0,0,0,,What do you say we get a drink first?
+Dialogue: 0,0:11:15.92,0:11:17.84,Default,,0,0,0,,Ew! He is drinking filthy water.
+Dialogue: 0,0:11:17.92,0:11:19.80,Default,,0,0,0,,What is wrong with this guy?
+Dialogue: 0,0:11:22.36,0:11:23.56,Default,,0,0,0,,Yummy.
+Dialogue: 0,0:11:26.12,0:11:28.00,Default,,0,0,0,,This is my ability!
+Dialogue: 0,0:11:28.08,0:11:33.92,Default,,0,0,0,,I can consume toxic chemicals\Nand convert them into plasma energy.
+Dialogue: 0,0:11:34.00,0:11:35.04,Default,,0,0,0,,Like this!
+Dialogue: 0,0:11:46.64,0:11:51.32,Default,,0,0,0,,The more toxic materials I consume,\Nthe stronger I become.
+Dialogue: 0,0:11:52.68,0:11:54.76,Default,,0,0,0,,Toxic Plasma Shots!
+Dialogue: 0,0:11:58.24,0:11:59.44,Default,,0,0,0,,Run for it!
+Dialogue: 0,0:11:59.52,0:12:00.64,Default,,0,0,0,,No time!
+Dialogue: 0,0:12:00.72,0:12:02.04,Default,,0,0,0,,Time Stop!
+Dialogue: 0,0:12:10.84,0:12:12.72,Default,,0,0,0,,Hand over your powers to me.
+Dialogue: 0,0:12:14.04,0:12:19.28,Default,,0,0,0,,Only the chosen one\Ncan use the powers of the Power Spheres.
+Dialogue: 0,0:12:19.36,0:12:22.12,Default,,0,0,0,,I need it to protect Earth.
+Dialogue: 0,0:12:23.80,0:12:25.36,Default,,0,0,0,,You want to protect Earth?
+Dialogue: 0,0:12:44.80,0:12:46.80,Default,,0,0,0,,Thank goodness I wasn't hit!
+Dialogue: 0,0:12:51.32,0:12:53.08,Default,,0,0,0,,Energy Constrictors!
+Dialogue: 0,0:12:56.72,0:12:59.56,Default,,0,0,0,,Hand me over your powers,
+Dialogue: 0,0:12:59.64,0:13:01.56,Default,,0,0,0,,and forget about Pang!
+Dialogue: 0,0:13:01.64,0:13:04.08,Default,,0,0,0,,Fang is my friend.
+Dialogue: 0,0:13:05.92,0:13:10.20,Default,,0,0,0,,Fang deceived you,\Nyet you still call him a friend?
+Dialogue: 0,0:13:14.04,0:13:16.44,Default,,0,0,0,,So? You like being target practice?
+Dialogue: 0,0:13:16.52,0:13:17.80,Default,,0,0,0,,Hey, Hungry Toad!
+Dialogue: 0,0:13:18.72,0:13:21.88,Default,,0,0,0,,You like eating, right?\NHave a bite of this!
+Dialogue: 0,0:13:24.68,0:13:27.60,Default,,0,0,0,,Do you think I can't eat rocks?
+Dialogue: 0,0:13:27.68,0:13:29.68,Default,,0,0,0,,Yaya's Cookie Transformation!
+Dialogue: 0,0:13:38.28,0:13:39.96,Default,,0,0,0,,That's gonna hurt so bad!
+Dialogue: 0,0:13:48.32,0:13:49.88,Default,,0,0,0,,Energy Barrier!
+Dialogue: 0,0:13:57.68,0:14:03.08,Default,,0,0,0,,That cookie was so vile!\NIt tasted really good!
+Dialogue: 0,0:14:04.92,0:14:06.92,Default,,0,0,0,,Oh no! He liked it!
+Dialogue: 0,0:14:08.32,0:14:10.92,Default,,0,0,0,,He became even stronger!\NWhat are we going to do, Yaya?
+Dialogue: 0,0:14:12.80,0:14:16.20,Default,,0,0,0,,So, there is a creature out there\Nthat likes my cookies!
+Dialogue: 0,0:14:16.28,0:14:18.68,Default,,0,0,0,,Oh no, she's actually touched by this!
+Dialogue: 0,0:14:18.76,0:14:20.00,Default,,0,0,0,,So many regrets.
+Dialogue: 0,0:14:21.76,0:14:24.60,Default,,0,0,0,,Yummy, got any more of those cookies?
+Dialogue: 0,0:14:25.36,0:14:26.40,Default,,0,0,0,,Enough.
+Dialogue: 0,0:14:26.48,0:14:28.88,Default,,0,0,0,,Lahap, let's annihilate all of them.
+Dialogue: 0,0:14:31.04,0:14:32.52,Default,,0,0,0,,Got it, Captain.
+Dialogue: 0,0:14:40.04,0:14:42.60,Default,,0,0,0,,And now, onto the next course…
+Dialogue: 0,0:14:42.68,0:14:45.52,Default,,0,0,0,,Toxic Plasma!
+Dialogue: 0,0:14:46.40,0:14:49.28,Default,,0,0,0,,Don't! Shadow Finger Attack!
+Dialogue: 0,0:15:03.60,0:15:06.32,Default,,0,0,0,,Captain, here are their power watches.
+Dialogue: 0,0:15:06.40,0:15:07.60,Default,,0,0,0,,Our mission is complete.
+Dialogue: 0,0:15:10.56,0:15:11.92,Default,,0,0,0,,Return our power watches!
+Dialogue: 0,0:15:12.00,0:15:16.68,Default,,0,0,0,,Please, forget about them.\NThey are not worthy to fight with you.
+Dialogue: 0,0:15:16.76,0:15:18.24,Default,,0,0,0,,What are you doing, Fang?
+Dialogue: 0,0:15:18.32,0:15:22.24,Default,,0,0,0,,I made a mistake!\NI should never have sided with them!
+Dialogue: 0,0:15:22.32,0:15:28.56,Default,,0,0,0,,What? We displayed our strength\Nand beat the crap out of your friends,
+Dialogue: 0,0:15:28.64,0:15:30.72,Default,,0,0,0,,and only then did you come to your senses?
+Dialogue: 0,0:15:31.44,0:15:33.84,Default,,0,0,0,,You should be…
+Dialogue: 0,0:15:33.92,0:15:34.80,Default,,0,0,0,,Enough!
+Dialogue: 0,0:15:36.04,0:15:37.28,Default,,0,0,0,,Pang has come to his senses.
+Dialogue: 0,0:15:37.36,0:15:40.40,Default,,0,0,0,,But if you disobey my orders again,
+Dialogue: 0,0:15:40.48,0:15:43.48,Default,,0,0,0,,I will punish you myself, understood?
+Dialogue: 0,0:15:43.56,0:15:45.12,Default,,0,0,0,,Yes, Captain!
+Dialogue: 0,0:15:45.20,0:15:47.08,Default,,0,0,0,,It is true what you said.
+Dialogue: 0,0:15:47.16,0:15:49.32,Default,,0,0,0,,They are not worthy to fight with me!
+Dialogue: 0,0:15:49.40,0:15:51.20,Default,,0,0,0,,Let us go!
+Dialogue: 0,0:15:51.28,0:15:53.92,Default,,0,0,0,,Damn! I was just about to eat this bomb.
+Dialogue: 0,0:15:54.00,0:15:55.64,Default,,0,0,0,,Return to the spaceship!
+Dialogue: 0,0:16:10.04,0:16:13.44,Default,,0,0,0,,Fang, don't go! You are our friend!
+Dialogue: 0,0:16:20.44,0:16:22.44,Default,,0,0,0,,Enough! You are not my friend!
+Dialogue: 0,0:16:41.48,0:16:43.56,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:16:43.64,0:16:47.00,Default,,0,0,0,,Come on! It's just a small cut.\NYou're making such a fuss.
+Dialogue: 0,0:16:47.76,0:16:50.68,Default,,0,0,0,,Small? We were squashed just now!
+Dialogue: 0,0:16:50.76,0:16:53.56,Default,,0,0,0,,Yeah. We've never met\Nan enemy this strong!
+Dialogue: 0,0:16:53.64,0:16:56.36,Default,,0,0,0,,Yeah! All our power watches are gone too!
+Dialogue: 0,0:16:57.80,0:16:59.36,Default,,0,0,0,,Forgive us, Ochobot.
+Dialogue: 0,0:16:59.96,0:17:02.28,Default,,0,0,0,,Don't worry.\NWhat matters is you're all safe.
+Dialogue: 0,0:17:02.36,0:17:04.44,Default,,0,0,0,,Make us new power watches!
+Dialogue: 0,0:17:04.52,0:17:08.08,Default,,0,0,0,,How can I? I only have five powers!
+Dialogue: 0,0:17:08.16,0:17:11.36,Default,,0,0,0,,This wouldn't have happened\Nif Fang had told us his real identity.
+Dialogue: 0,0:17:11.44,0:17:14.12,Default,,0,0,0,,That traitor Fang!\NHe's actually an evil alien!
+Dialogue: 0,0:17:14.20,0:17:17.48,Default,,0,0,0,,No. Fang is not evil.\NI think he was forced to do it.
+Dialogue: 0,0:17:17.56,0:17:20.16,Default,,0,0,0,,But he took away all your powers!
+Dialogue: 0,0:17:20.24,0:17:23.40,Default,,0,0,0,,Because he was protecting us\Nfrom Lahap and Kaizo.
+Dialogue: 0,0:17:23.48,0:17:26.52,Default,,0,0,0,,Maybe. It would've been more dangerous\Nif he hadn't done that.
+Dialogue: 0,0:17:27.20,0:17:29.08,Default,,0,0,0,,I feel bad\Nthat he has to follow that Kaizo.
+Dialogue: 0,0:17:29.16,0:17:32.64,Default,,0,0,0,,In that case,\Nall of you have to go and rescue Fang!
+Dialogue: 0,0:17:32.72,0:17:34.28,Default,,0,0,0,,Fang is still your friend!
+Dialogue: 0,0:17:34.36,0:17:36.16,Default,,0,0,0,,But how, Tok Aba?
+Dialogue: 0,0:17:36.24,0:17:39.92,Default,,0,0,0,,Kaizo has gone to space,\Nand we're without our powers.
+Dialogue: 0,0:17:40.00,0:17:42.72,Default,,0,0,0,,Yeah. We're no longer superheroes.
+Dialogue: 0,0:17:43.52,0:17:45.20,Default,,0,0,0,,Superhero, you say.
+Dialogue: 0,0:17:45.28,0:17:46.76,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:17:55.32,0:17:59.68,Default,,0,0,0,,Congratulations, Captain. We now have\Nfour power watches for our squad.
+Dialogue: 0,0:17:59.76,0:18:00.96,Default,,0,0,0,,Our mission is complete.
+Dialogue: 0,0:18:01.04,0:18:03.40,Default,,0,0,0,,Not yet. There is still one more.
+Dialogue: 0,0:18:04.20,0:18:06.28,Default,,0,0,0,,Hand over your watch.
+Dialogue: 0,0:18:06.36,0:18:09.36,Default,,0,0,0,,You don't deserve to be using\Ntwo powers at once.
+Dialogue: 0,0:18:11.04,0:18:12.20,Default,,0,0,0,,Yes, Captain.
+Dialogue: 0,0:18:14.32,0:18:16.52,Default,,0,0,0,,No, don't come near me!
+Dialogue: 0,0:18:16.60,0:18:18.00,Default,,0,0,0,,Get over here!
+Dialogue: 0,0:18:18.08,0:18:19.68,Default,,0,0,0,,No!
+Dialogue: 0,0:18:21.60,0:18:22.96,Default,,0,0,0,,Stay away!
+Dialogue: 0,0:18:33.84,0:18:36.80,Default,,0,0,0,,Oh no! Mr. Boss, he got the superpowers.
+Dialogue: 0,0:18:36.88,0:18:38.24,Default,,0,0,0,,Blast him, Probe!
+Dialogue: 0,0:18:53.72,0:18:56.00,Default,,0,0,0,,Now, our mission is complete.
+Dialogue: 0,0:18:57.80,0:18:59.56,Default,,0,0,0,,Lahap, what is our status?
+Dialogue: 0,0:18:59.64,0:19:01.16,Default,,0,0,0,,All ready, Captain.
+Dialogue: 0,0:19:01.24,0:19:03.56,Default,,0,0,0,,We can depart about now…
+Dialogue: 0,0:19:04.16,0:19:05.00,Default,,0,0,0,,What was that?
+Dialogue: 0,0:19:05.08,0:19:09.08,Default,,0,0,0,,What?\NAnother space vessel is attacking us!
+Dialogue: 0,0:19:15.64,0:19:18.16,Default,,0,0,0,,Who dares attack us?
+Dialogue: 0,0:19:18.84,0:19:21.48,Default,,0,0,0,,Looks like it's…
+Dialogue: 0,0:19:21.56,0:19:23.60,Default,,0,0,0,,{\i1}I am Adu Du!{\i0}
+Dialogue: 0,0:19:23.68,0:19:26.48,Default,,0,0,0,,{\i1}Captain of the Jero-Jero Supervillains!{\i0}
+Dialogue: 0,0:19:26.56,0:19:27.80,Default,,0,0,0,,{\i1}Let go of Fang!{\i0}
+Dialogue: 0,0:19:30.56,0:19:32.48,Default,,0,0,0,,A FEW HOURS EARLIER…
+Dialogue: 0,0:19:32.56,0:19:34.72,Default,,0,0,0,,Help to rescue Fang?
+Dialogue: 0,0:19:34.80,0:19:36.48,Default,,0,0,0,,Why should I help you guys?
+Dialogue: 0,0:19:36.56,0:19:39.16,Default,,0,0,0,,That's true! We only help villains!
+Dialogue: 0,0:19:39.24,0:19:42.40,Default,,0,0,0,,Hey, Fang is a villain too!\NHe's a traitor!
+Dialogue: 0,0:19:43.28,0:19:44.88,Default,,0,0,0,,That's kind of true.
+Dialogue: 0,0:19:46.64,0:19:49.24,Default,,0,0,0,,No need to think! You're a supervillain!
+Dialogue: 0,0:19:49.32,0:19:51.16,Default,,0,0,0,,Help villains like Fang!
+Dialogue: 0,0:19:51.24,0:19:55.60,Default,,0,0,0,,Stay true to your evil principles.\NWhich are to help other villains, right?
+Dialogue: 0,0:19:56.28,0:19:59.12,Default,,0,0,0,,But Captain Kaizo is dangerous.
+Dialogue: 0,0:19:59.20,0:20:00.44,Default,,0,0,0,,He's just too strong!
+Dialogue: 0,0:20:00.52,0:20:02.08,Default,,0,0,0,,Please help, Adu Du.
+Dialogue: 0,0:20:02.16,0:20:04.84,Default,,0,0,0,,Fang is an evil alien who needs your help!
+Dialogue: 0,0:20:06.16,0:20:07.08,Default,,0,0,0,,Fine!
+Dialogue: 0,0:20:07.16,0:20:08.64,Default,,0,0,0,,What? Mr. Boss?
+Dialogue: 0,0:20:08.72,0:20:10.76,Default,,0,0,0,,What they say is true, Probe.
+Dialogue: 0,0:20:10.84,0:20:13.92,Default,,0,0,0,,Why declare ourselves\Nto be Jero-Jero Supervillains
+Dialogue: 0,0:20:14.00,0:20:16.28,Default,,0,0,0,,if we don't follow\Nour villainous principles?
+Dialogue: 0,0:20:16.36,0:20:18.12,Default,,0,0,0,,Come! Let us go rescue Fang!
+Dialogue: 0,0:20:18.20,0:20:21.16,Default,,0,0,0,,Jero-Jero Supervillains, mobilize!
+Dialogue: 0,0:20:23.16,0:20:24.84,Default,,0,0,0,,You're awesome, Adu Du.
+Dialogue: 0,0:20:28.04,0:20:30.88,Default,,0,0,0,,{\i1}Take my hand{\i0}
+Dialogue: 0,0:20:30.96,0:20:34.36,Default,,0,0,0,,{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:20:34.44,0:20:37.56,Default,,0,0,0,,{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:20:37.64,0:20:41.24,Default,,0,0,0,,{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:20:41.32,0:20:44.32,Default,,0,0,0,,{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:20:44.40,0:20:47.80,Default,,0,0,0,,{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:47.88,0:20:50.96,Default,,0,0,0,,{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:51.04,0:20:54.64,Default,,0,0,0,,{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:54.72,0:20:58.04,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.12,0:21:02.80,Default,,0,0,0,,{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:02.88,0:21:07.52,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:08.24,0:21:11.24,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:11.32,0:21:14.40,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:14.48,0:21:18.40,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:18.48,0:21:21.36,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:21.44,0:21:24.60,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:24.68,0:21:28.04,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:28.12,0:21:31.24,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:31.32,0:21:34.84,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:34.92,0:21:38.12,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:38.20,0:21:41.80,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:41.88,0:21:44.84,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:44.92,0:21:48.24,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:48.32,0:21:51.96,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:52.04,0:21:55.24,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:55.32,0:21:59.04,Default,,0,0,0,,{\i1}Hang on tight{\i0}
